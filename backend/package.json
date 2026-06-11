@@ -1,0 +1,22 @@
+{
+  "name": "robot-management-system",
+  "version": "1.0.0",
+  "description": "A beginner-friendly Node.js backend for robotic operation management",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "robot",
+    "express",
+    "api"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^4.18.2",
+    "sqlite3": "^6.0.1"
+  }
+}
