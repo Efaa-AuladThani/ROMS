@@ -1,4 +1,4 @@
-# ROMS — Robot Operations Management System
+# ROMS — Robotic Operations Management System
 
 A web-based management and monitoring platform for autonomous solar panel 
 cleaning robots at GUtech Solar Farm, Oman.
