@@ -1,0 +1,97 @@
+.activity-logs {
+  padding: 20px;
+  min-height: 100vh;
+  background: #f5f7fb;
+  font-family: Arial, sans-serif;
+}
+
+.logs-card {
+  width: 100%;
+  max-width: 800px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(25, 34, 67, 0.12);
+  padding: 28px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 1.9rem;
+  color: #172b4d;
+}
+
+.subtitle {
+  margin: 0 0 24px;
+  color: #5e6c84;
+  font-size: 1rem;
+}
+
+.message {
+  margin: 14px 0;
+  color: #5e6c84;
+  font-size: 0.98rem;
+}
+
+.error {
+  color: #c92a2a;
+}
+
+.log-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-height: 600px;
+  overflow-y: auto;
+}
+
+.log-item {
+  border: 1px solid #e3e8f1;
+  border-radius: 12px;
+  padding: 16px 18px;
+  background: #f8fafd;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.log-time {
+  color: #6b778c;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.log-message {
+  color: #172b4d;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.log-empty {
+  color: #5e6c84;
+  font-size: 1rem;
+  text-align: center;
+  padding: 40px;
+}
+
+.logs-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 8px;
+}
+
+.export-btn {
+  background: #0052cc;
+  color: white;
+  border: none;
+  padding: 9px 20px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.export-btn:hover {
+  background: #0040a3;
+}

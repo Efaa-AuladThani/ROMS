@@ -1,0 +1,36 @@
+.app {
+  display: flex;
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.main-content {
+  flex: 1;
+  min-width: 0;
+  margin-left: 280px;
+  transition: margin-left 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  background: linear-gradient(135deg, #f5f7fc 0%, #f0f3f9 100%);
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.app .sidebar.collapsed ~ .main-content {
+  margin-left: 90px;
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    margin-left: 0;
+  }
+
+  .app .sidebar.collapsed ~ .main-content {
+    margin-left: 0;
+  }
+}
+
+
+

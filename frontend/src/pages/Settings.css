@@ -1,0 +1,429 @@
+/* Settings Page Styles */
+
+.page h1 {
+  margin: 0 0 24px;
+  font-size: 28px;
+  font-weight: 700;
+  color: #172b4d;
+  letter-spacing: -0.5px;
+}
+
+/* Settings Grid Layout - 2x2 */
+.settings-grid-4 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+/* Settings Card */
+.settings-card {
+  background: #ffffff;
+  border: 1px solid #d4dce8;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  overflow: hidden;
+  transition: all 0.2s ease;
+}
+
+.settings-card:hover {
+  border-color: #a8afc0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.settings-card-title {
+  margin: 0;
+  padding: 20px 24px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #172b4d;
+  letter-spacing: 0.5px;
+  text-transform: capitalize;
+  border-bottom: 1px solid #e8ecf3;
+  background: #ffffff;
+}
+
+.settings-card-content {
+  padding: 20px 24px;
+}
+
+/* Form Groups */
+.settings-form-group {
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.settings-form-group:last-of-type {
+  margin-bottom: 0;
+}
+
+.settings-form-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #5e6c84;
+  text-transform: capitalize;
+  letter-spacing: 0.2px;
+}
+
+.settings-form-input {
+  padding: 10px 12px;
+  border: 1px solid #c5cad8;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #172b4d;
+  background: #ffffff;
+  transition: all 0.2s ease;
+  font-family: inherit;
+}
+
+.settings-form-input:hover {
+  border-color: #a8afc0;
+  background: #f8fafd;
+}
+
+.settings-form-input:focus {
+  outline: none;
+  border-color: #0052cc;
+  box-shadow: 0 0 0 2px rgba(0, 82, 204, 0.08);
+}
+
+.settings-form-input[type="number"] {
+  font-family: 'Monaco', 'Courier New', monospace;
+}
+
+/* Checkbox Group */
+.settings-checkbox-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  padding: 8px 0;
+}
+
+.settings-checkbox-group:last-child {
+  margin-bottom: 0;
+}
+
+.settings-checkbox {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border: 2px solid #c5cad8;
+  border-radius: 4px;
+  background: #ffffff;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.settings-checkbox:hover {
+  border-color: #0052cc;
+  background: #f8fafd;
+}
+
+.settings-checkbox:checked {
+  background: #0052cc;
+  border-color: #0052cc;
+}
+
+.settings-checkbox:checked::after {
+  content: '✓';
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.settings-checkbox:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(0, 82, 204, 0.1);
+}
+
+.settings-checkbox-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #172b4d;
+  cursor: pointer;
+  margin: 0;
+  user-select: none;
+}
+
+/* System Information Rows */
+.system-info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #e8ecf3;
+  font-size: 14px;
+}
+
+.system-info-row:last-of-type {
+  border-bottom: none;
+  padding-bottom: 16px;
+}
+
+.system-info-label {
+  font-weight: 600;
+  color: #5e6c84;
+}
+
+.system-info-value {
+  font-weight: 600;
+  color: #172b4d;
+  font-family: 'Monaco', 'Courier New', monospace;
+}
+
+/* Check for Updates Button */
+.btn-check-updates {
+  width: 100%;
+  padding: 10px 16px;
+  margin-top: 12px;
+  background: #0052cc;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-check-updates:hover {
+  background: #0040a3;
+  box-shadow: 0 4px 12px rgba(0, 82, 204, 0.2);
+  transform: translateY(-1px);
+}
+
+.btn-check-updates:active {
+  transform: translateY(0);
+}
+
+/* Maintenance Schedule */
+.maintenance-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.maintenance-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  border: 1px solid #e8ecf3;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.maintenance-item:hover {
+  border-color: #d4dce8;
+  background: #f8fafd;
+}
+
+.maintenance-item.overdue {
+  background: #fffbeb;
+  border-color: #fcd34d;
+}
+
+.maintenance-item.overdue:hover {
+  background: #fef3c7;
+  border-color: #fbbf24;
+}
+
+.maintenance-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.maintenance-task {
+  font-size: 14px;
+  font-weight: 600;
+  color: #172b4d;
+}
+
+.maintenance-robot {
+  font-size: 12px;
+  color: #8590a2;
+}
+
+.maintenance-due {
+  font-size: 13px;
+  font-weight: 600;
+  color: #5e6c84;
+  white-space: nowrap;
+}
+
+.maintenance-item.overdue .maintenance-due {
+  color: #d97706;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .settings-grid-4 {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .page {
+    padding: 16px;
+  }
+
+  .page h1 {
+    font-size: 24px;
+    margin-bottom: 16px;
+  }
+
+  .settings-grid-4 {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .settings-card {
+    border-radius: 10px;
+  }
+
+  .settings-card-title {
+    font-size: 14px;
+    padding: 16px 20px;
+  }
+
+  .settings-card-content {
+    padding: 16px 20px;
+  }
+
+  .settings-form-input {
+    padding: 9px 10px;
+    font-size: 13px;
+  }
+
+  .settings-checkbox-group {
+    gap: 8px;
+    margin-bottom: 10px;
+    padding: 6px 0;
+  }
+
+  .settings-checkbox-label {
+    font-size: 13px;
+  }
+
+  .system-info-row {
+    padding: 10px 0;
+    font-size: 13px;
+  }
+
+  .maintenance-task {
+    font-size: 13px;
+  }
+
+  .maintenance-robot {
+    font-size: 11px;
+  }
+
+  .maintenance-due {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .page {
+    padding: 12px;
+  }
+
+  .page h1 {
+    font-size: 20px;
+    margin-bottom: 12px;
+  }
+
+  .settings-grid-4 {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .settings-card {
+    border-radius: 8px;
+  }
+
+  .settings-card-title {
+    font-size: 13px;
+    padding: 14px 16px;
+    letter-spacing: 0.3px;
+  }
+
+  .settings-card-content {
+    padding: 14px 16px;
+  }
+
+  .settings-form-group {
+    margin-bottom: 12px;
+    gap: 5px;
+  }
+
+  .settings-form-label {
+    font-size: 12px;
+  }
+
+  .settings-form-input {
+    padding: 8px 10px;
+    font-size: 13px;
+  }
+
+  .settings-checkbox {
+    width: 16px;
+    height: 16px;
+  }
+
+  .settings-checkbox-group {
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+
+  .settings-checkbox-label {
+    font-size: 12px;
+  }
+
+  .system-info-row {
+    padding: 8px 0;
+    font-size: 12px;
+  }
+
+  .system-info-label,
+  .system-info-value {
+    font-size: 12px;
+  }
+
+  .btn-check-updates {
+    padding: 9px 14px;
+    font-size: 13px;
+    margin-top: 10px;
+  }
+
+  .maintenance-item {
+    padding: 10px;
+    gap: 8px;
+  }
+
+  .maintenance-task {
+    font-size: 12px;
+  }
+
+  .maintenance-robot {
+    font-size: 10px;
+  }
+
+  .maintenance-due {
+    font-size: 11px;
+  }
+}
+
